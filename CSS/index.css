@@ -1,0 +1,43 @@
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header {
+    height: 400px;
+    backgrouns-color: rgb(168, 194, 235);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.section {
+    border: 5px solid gray;
+    border-radius: 5px;
+    margin: 50px 5px;
+    padding: 5px 10px;
+}
+
+h2 {
+    color:cornflowerblue;
+}
+
+h3 {
+    color:cornflowerblue;
+}
+
+h4 {
+    color:cornflowerblue;
+}
+
+.footer {
+    border-top: 5px solid gray;
+}
