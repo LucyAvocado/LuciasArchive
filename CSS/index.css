@@ -5,7 +5,7 @@
 
 .header {
     height: 400px;
-    backgrouns-color: rgb(168, 194, 235);
+    background-color: rgb(168, 194, 235);
     color: black;
     display: flex;
     flex-direction: column;
