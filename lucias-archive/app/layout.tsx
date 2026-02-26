@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Saira, Ubuntu_Mono } from "next/font/google";
+import {Ubuntu} from "next/font/google";
 import "./globals.css";
+import Header from './components/Header';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -9,6 +11,24 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+const ubuntuSans = Ubuntu({
+  weight: "300",
+  variable: "--font-ubuntu",
+  subsets: ["latin"],
+});
+
+const ubuntuMono = Ubuntu_Mono({
+  weight: "700",
+  variable: "--font-ubuntu",
+  subsets: ["latin"],
+});
+
+const saira = Saira({
+  weight: "700",
+  variable: "--font-saira",
   subsets: ["latin"],
 });
 
@@ -25,9 +45,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${saira.variable} ${ubuntuMono.variable} antialiased`}
       >
-        {children}
+      <Header />
+      {children}
       </body>
     </html>
   );
